@@ -1,4 +1,4 @@
-**To use saffron, you will need to require it from a separate NodeJS App.**
+**To use saffron, you will need to import it from a separate NodeJS App.**
 
 To install it, use:
 `npm i @poiw-org/saffron` or - if you are fancy: `yarn add @poiw-org/saffron`.<br/><br/>
