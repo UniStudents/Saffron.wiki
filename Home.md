@@ -1,5 +1,3 @@
-# Saffron's Docs
-
 ## Introduction
 Welcome to saffron's docs! Saffron was built to help teams collect and compile huge lists of aggregated news and announcement content intuitively and efficiently. 
 
