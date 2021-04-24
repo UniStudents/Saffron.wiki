@@ -11,7 +11,7 @@ import saffron from "@poiw-org/saffron"
 ```
 const saffron = require("poiw-org/saffron")
 ```
-and then, write your desired configuration in a `saffron.json` file and save it at your project's root folder.
+Then, write your desired configuration in a `saffron.json` file and save it in your project's root folder.
 Finally, initialize saffron using:
 ```
 await saffron.initialize()
